@@ -2405,5 +2405,35 @@
     "name": "Upgraded Dell Latitude 5420 i5 1145G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-11-27T23:38:52.535Z"
+  },
+  "82920": {
+    "name": "Lenovo ThinkPad X13 Gen 1 i5 10310U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-11-30T01:26:02.832Z"
+  },
+  "82921": {
+    "name": "Lenovo ThinkPad T14 i5 10310U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-11-30T01:26:02.832Z"
+  },
+  "82922": {
+    "name": "Upgraded Lenovo ThinkPad T14 i5 10310U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-11-30T01:26:02.832Z"
+  },
+  "82924": {
+    "name": "Lenovo ThinkPad L14 i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-11-30T01:26:02.832Z"
+  },
+  "82925": {
+    "name": "Lenovo ThinkPad T14s i5 10310U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-11-30T01:26:02.832Z"
+  },
+  "82926": {
+    "name": "Upgraded Dell OptiPlex 3080 i5 10500T Micro Tower Only - Windows 11",
+    "image": null,
+    "firstSeen": "2026-11-30T01:26:02.628Z"
   }
 }
