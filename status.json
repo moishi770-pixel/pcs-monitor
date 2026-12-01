@@ -1,26 +1,24 @@
 {
   "agentStatus": "active",
   "lastScan": {
-    "startedAt": "2026-11-30T23:34:01.811Z",
-    "finishedAt": "2026-11-30T23:34:02.463Z",
+    "startedAt": "2026-12-01T12:15:34.310Z",
+    "finishedAt": "2026-12-01T12:15:34.901Z",
     "durationSeconds": 1,
-    "totalFound": 15,
-    "newFound": 4,
-    "goodDeals": 1,
-    "sampleDeals": [
-      {
-        "name": "Apple MacBook Air 13-inch M1 - Golden Gate",
-        "price": "$130.00",
-        "url": "https://pcsrefurbished.com/sales/productPage?productID=80953",
-        "image": null
-      }
-    ]
+    "totalFound": 10,
+    "newFound": 1,
+    "goodDeals": 0,
+    "sampleDeals": []
   },
   "notificationsToday": {
     "date": "2026-11-30",
     "count": 1
   },
   "activityLog": [
+    {
+      "ts": "2026-12-01T12:15:34.902Z",
+      "type": "scan_complete",
+      "message": "סריקה הושלמה: נמצאו 10 מחשבים (1 חדשים) תוך 1 שניות"
+    },
     {
       "ts": "2026-11-30T23:34:05.487Z",
       "type": "notification_sent",
@@ -140,11 +138,6 @@
       "ts": "2026-11-23T23:57:11.759Z",
       "type": "new_deal",
       "message": "נמצאה התאמה: Microsoft Surface Pro 7+ i7 1165G7 - Windows 11"
-    },
-    {
-      "ts": "2026-11-23T23:57:11.759Z",
-      "type": "scan_complete",
-      "message": "סריקה הושלמה: נמצאו 19 מחשבים (6 חדשים) תוך 1 שניות"
     }
   ]
 }
