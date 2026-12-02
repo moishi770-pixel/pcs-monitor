@@ -2460,5 +2460,20 @@
     "name": "Dell Latitude 5320 i5 1145G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-12-01T12:15:34.901Z"
+  },
+  "82935": {
+    "name": "Lenovo ThinkPad T14 i5 1250P - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-02T11:05:27.127Z"
+  },
+  "82940": {
+    "name": "Dell OptiPlex 7480 i5 10500 All-In-One (AiO) Desktop Full Set - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-02T11:05:26.954Z"
+  },
+  "82943": {
+    "name": "Dell OptiPlex 7490 i5 10500 All-In-One (AiO) Desktop Full Set - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-02T11:05:26.954Z"
   }
 }
