@@ -2480,5 +2480,15 @@
     "name": "Dell OptiPlex 7490 i5 10500 All-In-One (AiO) Desktop Full Set - Windows 11",
     "image": null,
     "firstSeen": "2026-12-02T11:05:26.954Z"
+  },
+  "82953": {
+    "name": "Lenovo ThinkPad T14 Gen 3 i5 1245U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-04T08:20:43.449Z"
+  },
+  "82955": {
+    "name": "Lenovo ThinkPad T14 i7 1165G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-04T08:20:43.449Z"
   }
 }
