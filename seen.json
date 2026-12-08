@@ -606,6 +606,11 @@
     "image": null,
     "firstSeen": "2026-11-09T20:44:50.629Z"
   },
+  "68449": {
+    "name": "Dell Latitude 5520 i5 1145G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-08T23:42:32.825Z"
+  },
   "68468": {
     "name": "Upgraded Lenovo ThinkPad T14s Ryzen 5 PRO 4650U - Windows 11",
     "image": null,
@@ -2525,5 +2530,10 @@
     "name": "Touchscreen Lenovo ThinkPad T14 Gen 2 Ryzen 5 PRO 5650U - Windows 11",
     "image": null,
     "firstSeen": "2026-12-05T00:01:39.397Z"
+  },
+  "82970": {
+    "name": "Microsoft Surface Laptop Go 1st Gen i5 1035G1 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-08T23:42:32.825Z"
   }
 }
