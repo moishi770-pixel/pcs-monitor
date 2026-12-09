@@ -606,6 +606,11 @@
     "image": null,
     "firstSeen": "2026-11-09T20:44:50.629Z"
   },
+  "68446": {
+    "name": "Upgraded Lenovo ThinkPad T15 i5 1145G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-09T23:20:25.557Z"
+  },
   "68449": {
     "name": "Dell Latitude 5520 i5 1145G7 - Windows 11",
     "image": null,
@@ -705,6 +710,11 @@
     "name": "Upgraded Lenovo ThinkPad T14 i7 1165G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-08-25T14:04:24.030Z"
+  },
+  "70895": {
+    "name": "Upgraded Dell Latitude 7320 i5 1145G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-09T23:20:25.558Z"
   },
   "70896": {
     "name": "Lenovo ThinkPad T14 Gen 3 i5 1235U - Windows 11",
@@ -2535,5 +2545,10 @@
     "name": "Microsoft Surface Laptop Go 1st Gen i5 1035G1 - Windows 11",
     "image": null,
     "firstSeen": "2026-12-08T23:42:32.825Z"
+  },
+  "82973": {
+    "name": "Dell Latitude 3520 i5 1145G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-09T23:20:25.558Z"
   }
 }
