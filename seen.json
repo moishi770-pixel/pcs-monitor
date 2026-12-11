@@ -14,6 +14,11 @@
     "image": null,
     "firstSeen": "2026-09-21T18:54:49.676Z"
   },
+  "32419": {
+    "name": "Upgraded Lenovo ThinkPad L14 Gen 2 | i7-1165G7 | 500GB SSD",
+    "image": null,
+    "firstSeen": "2026-12-11T21:28:23.569Z"
+  },
   "34737": {
     "name": "Upgraded Dell Latitude 5590 i7 8650U - Windows 11",
     "image": null,
@@ -47,6 +52,11 @@
     "name": "Dell OptiPlex 5060 i5 8500T Mini Desktop Full Set  - Windows 11",
     "image": null,
     "firstSeen": "2026-07-27T16:22:10.729Z"
+  },
+  "36971": {
+    "name": "Upgraded Lenovo ThinkPad X1 Yoga Gen 5 2-in-1 | i7-10610U | 500GB SSD",
+    "image": null,
+    "firstSeen": "2026-12-11T21:28:23.569Z"
   },
   "36975": {
     "name": "HP EliteDesk 800 G5 i5 9500 Small (SFF) Desktop Full Set - Windows 11",
@@ -110,6 +120,11 @@
     "name": "HP EliteBook 840 G8 i5 1145G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-09-12T00:05:48.005Z"
+  },
+  "41486": {
+    "name": "Upgraded Lenovo ThinkPad L15 Gen 1 | i5-10210U | 16GB RAM",
+    "image": null,
+    "firstSeen": "2026-12-11T21:28:23.569Z"
   },
   "43135": {
     "name": "HP EliteBook 840 G7 i5-10210U Windows 11",
@@ -2551,6 +2566,11 @@
     "image": null,
     "firstSeen": "2026-12-05T00:01:39.397Z"
   },
+  "82965": {
+    "name": "Lenovo ThinkPad T14 Ryzen 5 4650U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-11T21:28:23.569Z"
+  },
   "82970": {
     "name": "Microsoft Surface Laptop Go 1st Gen i5 1035G1 - Windows 11",
     "image": null,
@@ -2565,5 +2585,20 @@
     "name": "Dell Latitude 7420 | i5-1135G7",
     "image": null,
     "firstSeen": "2026-12-11T04:37:54.300Z"
+  },
+  "82977": {
+    "name": "Touchscreen Lenovo ThinkPad T14 Ryzen 5 5650U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-11T21:28:23.569Z"
+  },
+  "82980": {
+    "name": "HP EliteBook 850 G7 | i5-10210U",
+    "image": null,
+    "firstSeen": "2026-12-11T21:28:23.569Z"
+  },
+  "82984": {
+    "name": "Lenovo ThinkPad L14 Gen 2 | Touch | i7-1165G7",
+    "image": null,
+    "firstSeen": "2026-12-11T21:28:23.569Z"
   }
 }
