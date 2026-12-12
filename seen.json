@@ -2600,5 +2600,15 @@
     "name": "Lenovo ThinkPad L14 Gen 2 | Touch | i7-1165G7",
     "image": null,
     "firstSeen": "2026-12-11T21:28:23.569Z"
+  },
+  "82985": {
+    "name": "Upgraded Dell OptiPlex 3090 i5 10500T Micro Tower Only - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-12T11:25:34.821Z"
+  },
+  "82988": {
+    "name": "Microsoft Surface Laptop 4 Ryzen 5 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-12T11:25:35.055Z"
   }
 }
