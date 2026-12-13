@@ -1,11 +1,11 @@
 {
   "agentStatus": "active",
   "lastScan": {
-    "startedAt": "2026-12-12T11:25:34.236Z",
-    "finishedAt": "2026-12-12T11:25:35.056Z",
+    "startedAt": "2026-12-13T03:10:06.278Z",
+    "finishedAt": "2026-12-13T03:10:06.970Z",
     "durationSeconds": 1,
     "totalFound": 11,
-    "newFound": 2,
+    "newFound": 0,
     "goodDeals": 0,
     "sampleDeals": []
   },
@@ -14,6 +14,11 @@
     "count": 1
   },
   "activityLog": [
+    {
+      "ts": "2026-12-13T03:10:06.970Z",
+      "type": "scan_complete",
+      "message": "סריקה הושלמה: נמצאו 11 מחשבים (0 חדשים) תוך 1 שניות"
+    },
     {
       "ts": "2026-12-12T11:25:35.056Z",
       "type": "scan_complete",
@@ -133,11 +138,6 @@
       "ts": "2026-11-30T23:34:05.487Z",
       "type": "notification_sent",
       "message": "נשלחה התראה (מייל: הצליח, ווטסאפ: הצליח, פוש-אפל: הצליח)"
-    },
-    {
-      "ts": "2026-11-30T23:34:02.463Z",
-      "type": "new_deal",
-      "message": "נמצאה התאמה: Apple MacBook Air 13-inch M1 - Golden Gate"
     }
   ]
 }
