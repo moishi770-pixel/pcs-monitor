@@ -2610,5 +2610,10 @@
     "name": "Microsoft Surface Laptop 4 Ryzen 5 - Windows 11",
     "image": null,
     "firstSeen": "2026-12-12T11:25:35.055Z"
+  },
+  "82990": {
+    "name": "HP ZBook Firefly 14 G9 i5 1240P - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-15T03:45:18.996Z"
   }
 }
