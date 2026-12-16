@@ -2615,5 +2615,15 @@
     "name": "HP ZBook Firefly 14 G9 i5 1240P - Windows 11",
     "image": null,
     "firstSeen": "2026-12-15T03:45:18.996Z"
+  },
+  "82992": {
+    "name": "Touchscreen Lenovo ThinkPad T14 Ryzen 54650U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-16T00:04:16.187Z"
+  },
+  "82993": {
+    "name": "Touchscreen HP EliteBook x360 1040 G8 i7 1185G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-16T00:04:16.187Z"
   }
 }
