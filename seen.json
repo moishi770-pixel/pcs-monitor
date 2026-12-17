@@ -900,6 +900,11 @@
     "image": null,
     "firstSeen": "2026-10-15T15:04:12.609Z"
   },
+  "74528": {
+    "name": "Upgraded Dell Latitude 5420 i7 1185G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T01:32:49.266Z"
+  },
   "74646": {
     "name": "Microsoft Surface Laptop 4 | i7-1185G7 | Touchscreen | Black | Windows 11",
     "image": "https://pcsrefurbished.com/img/en-us.svg",
@@ -2635,5 +2640,30 @@
     "name": "MS Surface Pro 7 | Touch | i5-1035G4",
     "image": null,
     "firstSeen": "2026-12-16T20:26:06.982Z"
+  },
+  "82997": {
+    "name": "Upgraded Dell Latitude 7420 i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T01:32:49.267Z"
+  },
+  "82998": {
+    "name": "Lenovo ThinkPad T14s i7 10510U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T01:32:49.267Z"
+  },
+  "82999": {
+    "name": "HP EliteBook 850 G8 i5 1145G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T01:32:49.267Z"
+  },
+  "83000": {
+    "name": "Upgraded HP ZBook Firefly 14 G7 i5 10210U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T01:32:49.267Z"
+  },
+  "83002": {
+    "name": "HP ProBook 650 i5 1235U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T01:32:49.267Z"
   }
 }
