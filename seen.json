@@ -316,6 +316,11 @@
     "image": null,
     "firstSeen": "2026-10-21T22:38:40.600Z"
   },
+  "55388": {
+    "name": "Upgraded HP ProBook 640 G8 i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:14.049Z"
+  },
   "55794": {
     "name": "Upgraded Dell OptiPlex 7070 i7 9700 Mini Desktop Full Set - Windows 11",
     "image": null,
@@ -336,10 +341,20 @@
     "image": null,
     "firstSeen": "2026-12-11T04:37:54.300Z"
   },
+  "56603": {
+    "name": "Lenovo ThinkCentre M70q Gen 2 Micro Tower | i3-10100T",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:13.801Z"
+  },
   "56626": {
     "name": "HP EliteBook 840 G9 i5 1245U - Windows 11",
     "image": null,
     "firstSeen": "2026-11-13T23:34:54.310Z"
+  },
+  "56845": {
+    "name": "Upgraded Dell OptiPlex 3080 SFF  Tower | i5-10505 | 16GB RAM | 500GB SSD",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:13.801Z"
   },
   "56854": {
     "name": "Upgraded Dell Latitude 5500 i7 8665U - Windows 11",
@@ -370,6 +385,11 @@
     "name": "Upgraded Dell Latitude 5591 i7 8850H - Windows 11",
     "image": null,
     "firstSeen": "2026-09-09T21:50:32.655Z"
+  },
+  "59151": {
+    "name": "Upgraded Dell OptiPlex 5060 SFF | i7-8700 | 500GB SSD",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:13.801Z"
   },
   "59564": {
     "name": "Upgraded Lenovo Thinkpad X1 Yoga 4th Gen i7 8665U - Windows 11",
@@ -2616,6 +2636,11 @@
     "image": null,
     "firstSeen": "2026-12-12T11:25:34.821Z"
   },
+  "82986": {
+    "name": "Lenovo ThinkPad T14 Ryzen 5 5650U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:14.049Z"
+  },
   "82988": {
     "name": "Microsoft Surface Laptop 4 Ryzen 5 - Windows 11",
     "image": null,
@@ -2665,5 +2690,25 @@
     "name": "HP ProBook 650 i5 1235U - Windows 11",
     "image": null,
     "firstSeen": "2026-12-17T01:32:49.267Z"
+  },
+  "83005": {
+    "name": "Dell Latitude 5530 i5 1235U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:14.049Z"
+  },
+  "83006": {
+    "name": "Dell Latitude 5540 i5 1335U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:14.049Z"
+  },
+  "83007": {
+    "name": "Touchscreen Lenovo ThinkPad T14 Ryzen 5 PRO 5640U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:14.049Z"
+  },
+  "83008": {
+    "name": "Upgraded HP EliteBook 840 G8 i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-17T19:33:14.049Z"
   }
 }
