@@ -1020,6 +1020,11 @@
     "image": null,
     "firstSeen": "2026-09-29T19:10:25.158Z"
   },
+  "76489": {
+    "name": "Dell Latitude 5420 i7 1185G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T23:30:33.508Z"
+  },
   "76490": {
     "name": "Microsoft Surface Laptop 5 i5 1245U - Windows 11",
     "image": null,
@@ -2765,5 +2770,15 @@
     "name": "HP EliteBook 830 G8 i5 1135G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-12-18T19:57:30.054Z"
+  },
+  "83018": {
+    "name": "Apple MacBook Pro 16-inch i9 9980H (1TB SSD) - Tahoe",
+    "image": null,
+    "firstSeen": "2026-12-18T23:30:33.509Z"
+  },
+  "83019": {
+    "name": "Apple MacBook Pro 16-inch i9 9980HK - Tahoe",
+    "image": null,
+    "firstSeen": "2026-12-18T23:30:33.509Z"
   }
 }

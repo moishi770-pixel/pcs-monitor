@@ -1,19 +1,47 @@
 {
   "agentStatus": "active",
   "lastScan": {
-    "startedAt": "2026-12-18T19:57:29.497Z",
-    "finishedAt": "2026-12-18T19:57:30.055Z",
+    "startedAt": "2026-12-18T23:30:32.591Z",
+    "finishedAt": "2026-12-18T23:30:33.510Z",
     "durationSeconds": 1,
-    "totalFound": 17,
-    "newFound": 7,
-    "goodDeals": 0,
-    "sampleDeals": []
+    "totalFound": 20,
+    "newFound": 3,
+    "goodDeals": 2,
+    "sampleDeals": [
+      {
+        "name": "Apple MacBook Pro 16-inch i9 9980H (1TB SSD) - Tahoe",
+        "price": "$230.00",
+        "url": "https://pcsrefurbished.com/sales/productPage?productID=83018",
+        "image": null
+      },
+      {
+        "name": "Apple MacBook Pro 16-inch i9 9980HK - Tahoe",
+        "price": "$245.00",
+        "url": "https://pcsrefurbished.com/sales/productPage?productID=83019",
+        "image": null
+      }
+    ]
   },
   "notificationsToday": {
-    "date": "2026-11-30",
+    "date": "2026-12-18",
     "count": 1
   },
   "activityLog": [
+    {
+      "ts": "2026-12-18T23:30:35.446Z",
+      "type": "notification_sent",
+      "message": "נשלחה התראה (מייל: נכשל, ווטסאפ: הצליח, פוש-אפל: הצליח)"
+    },
+    {
+      "ts": "2026-12-18T23:30:33.510Z",
+      "type": "new_deal",
+      "message": "נמצאה התאמה: Apple MacBook Pro 16-inch i9 9980H (1TB SSD) - Tahoe, Apple MacBook Pro 16-inch i9 9980HK - Tahoe"
+    },
+    {
+      "ts": "2026-12-18T23:30:33.510Z",
+      "type": "scan_complete",
+      "message": "סריקה הושלמה: נמצאו 20 מחשבים (3 חדשים) תוך 1 שניות"
+    },
     {
       "ts": "2026-12-18T19:57:30.055Z",
       "type": "scan_complete",
@@ -123,21 +151,6 @@
       "ts": "2026-12-09T07:59:25.807Z",
       "type": "scan_complete",
       "message": "סריקה הושלמה: נמצאו 8 מחשבים (0 חדשים) תוך 0 שניות"
-    },
-    {
-      "ts": "2026-12-08T23:42:32.827Z",
-      "type": "scan_complete",
-      "message": "סריקה הושלמה: נמצאו 6 מחשבים (2 חדשים) תוך 1 שניות"
-    },
-    {
-      "ts": "2026-12-08T12:23:08.485Z",
-      "type": "scan_complete",
-      "message": "סריקה הושלמה: נמצאו 2 מחשבים (0 חדשים) תוך 1 שניות"
-    },
-    {
-      "ts": "2026-12-08T01:35:43.375Z",
-      "type": "scan_complete",
-      "message": "סריקה הושלמה: נמצאו 2 מחשבים (0 חדשים) תוך 1 שניות"
     }
   ]
 }
