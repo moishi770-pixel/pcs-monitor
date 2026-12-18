@@ -2676,6 +2676,11 @@
     "image": null,
     "firstSeen": "2026-12-16T00:04:16.187Z"
   },
+  "82995": {
+    "name": "Dell Latitude 7420 i5 1145G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T19:57:30.053Z"
+  },
   "82996": {
     "name": "MS Surface Pro 7 | Touch | i5-1035G4",
     "image": null,
@@ -2730,5 +2735,35 @@
     "name": "Upgraded Dell Latitude 5530 i7 1265U - Windows 11",
     "image": null,
     "firstSeen": "2026-12-18T02:20:45.988Z"
+  },
+  "83011": {
+    "name": "Microsoft Surface Laptop 3 i5 1035G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T19:57:30.053Z"
+  },
+  "83012": {
+    "name": "Dell Latitude 7420 i7 1165G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T19:57:30.054Z"
+  },
+  "83014": {
+    "name": "Dell Latitude 7430 i5 1235U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T19:57:30.054Z"
+  },
+  "83015": {
+    "name": "Dell Latitude 7420 i7 1185G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T19:57:30.054Z"
+  },
+  "83016": {
+    "name": "HP EliteBook x360 1030 G8 Touchscreen i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T19:57:30.054Z"
+  },
+  "83017": {
+    "name": "HP EliteBook 830 G8 i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-18T19:57:30.054Z"
   }
 }
