@@ -1,10 +1,10 @@
 {
   "agentStatus": "active",
   "lastScan": {
-    "startedAt": "2026-12-20T16:11:25.924Z",
-    "finishedAt": "2026-12-20T16:11:26.497Z",
-    "durationSeconds": 1,
-    "totalFound": 19,
+    "startedAt": "2026-12-20T20:06:31.959Z",
+    "finishedAt": "2026-12-20T20:06:32.357Z",
+    "durationSeconds": 0,
+    "totalFound": 17,
     "newFound": 0,
     "goodDeals": 0,
     "sampleDeals": []
@@ -14,6 +14,11 @@
     "count": 1
   },
   "activityLog": [
+    {
+      "ts": "2026-12-20T20:06:32.357Z",
+      "type": "scan_complete",
+      "message": "סריקה הושלמה: נמצאו 17 מחשבים (0 חדשים) תוך 0 שניות"
+    },
     {
       "ts": "2026-12-20T16:11:26.497Z",
       "type": "scan_complete",
@@ -133,11 +138,6 @@
       "ts": "2026-12-16T00:04:16.188Z",
       "type": "scan_complete",
       "message": "סריקה הושלמה: נמצאו 8 מחשבים (2 חדשים) תוך 1 שניות"
-    },
-    {
-      "ts": "2026-12-15T03:45:18.997Z",
-      "type": "scan_complete",
-      "message": "סריקה הושלמה: נמצאו 9 מחשבים (1 חדשים) תוך 1 שניות"
     }
   ]
 }
