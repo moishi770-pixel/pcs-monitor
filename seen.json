@@ -980,6 +980,11 @@
     "image": null,
     "firstSeen": "2026-08-04T20:43:52.580Z"
   },
+  "74730": {
+    "name": "Upgraded Dell Latitude 7420 | Touch | i7-1185G7 | 32GB RAM | 500GB SSD",
+    "image": null,
+    "firstSeen": "2026-12-22T21:29:48.227Z"
+  },
   "74797": {
     "name": "HP ProBook 450 G8 | i5-1135G7",
     "image": null,
@@ -1630,6 +1635,11 @@
     "name": "Dell OptiPlex 5070 i5 8500 Small (SFF) Desktop Full Set - Windows 11",
     "image": null,
     "firstSeen": "2026-09-01T00:05:50.314Z"
+  },
+  "80867": {
+    "name": "Upgraded Dell Latitude 7420 | i7-1185G7 | 32GB RAM | 500GB SSD",
+    "image": null,
+    "firstSeen": "2026-12-22T21:29:48.227Z"
   },
   "80872": {
     "name": "Dell Latitude 5530 | i5-1235U",
@@ -2810,5 +2820,10 @@
     "name": "HP EliteBook 840 G8 i7 1165G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-12-19T02:41:53.189Z"
+  },
+  "83023": {
+    "name": "Upgraded Dell OptiPlex 7020 i5 14500T Mini Desaktop Full Set - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-22T21:29:47.922Z"
   }
 }
