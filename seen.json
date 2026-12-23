@@ -301,6 +301,11 @@
     "image": null,
     "firstSeen": "2026-07-30T22:47:43.681Z"
   },
+  "54283": {
+    "name": "Dell Latitude 5520 i5 1145G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-23T01:40:57.728Z"
+  },
   "54616": {
     "name": "MS Surface Laptop Go | Touch | i5-1035G1 | 120GB SSD",
     "image": null,
@@ -490,6 +495,11 @@
     "name": "HP ProBook 430 G6 i5 8365U - Windows 11",
     "image": null,
     "firstSeen": "2026-09-24T16:41:13.585Z"
+  },
+  "63471": {
+    "name": "Upgraded Dell OptiPlex 5090 i5 10600T Mini Desktop Full Set - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-23T01:40:57.360Z"
   },
   "63494": {
     "name": "Upgraded 13.5\" MS Surface Laptop 4 | Touch | i7-1185G7 | 500GB SSD | Black",
@@ -2825,5 +2835,25 @@
     "name": "Upgraded Dell OptiPlex 7020 i5 14500T Mini Desaktop Full Set - Windows 11",
     "image": null,
     "firstSeen": "2026-12-22T21:29:47.922Z"
+  },
+  "83024": {
+    "name": "Upgraded Dell Optiplex 5090 i5 10600T Micro Tower Only - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-23T01:40:57.360Z"
+  },
+  "83025": {
+    "name": "Upgraded Dell Precision 5570 i7 12800H - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-23T01:40:57.728Z"
+  },
+  "83026": {
+    "name": "Upgraded Dell Precision 5550 i7 10750H - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-23T01:40:57.728Z"
+  },
+  "83028": {
+    "name": "HP EliteBook 640 G9 i5 1235U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-23T01:40:57.728Z"
   }
 }
