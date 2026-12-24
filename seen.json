@@ -346,6 +346,16 @@
     "image": null,
     "firstSeen": "2026-11-17T00:48:06.258Z"
   },
+  "56399": {
+    "name": "Lenovo ThinkBook 15 G2 i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.945Z"
+  },
+  "56400": {
+    "name": "Upgraded Lenovo ThinkBook 15 G4 i7 1255U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.945Z"
+  },
   "56536": {
     "name": "Upgraded Dell Latitude 7410 i7 10610U - Windows 11",
     "image": null,
@@ -715,6 +725,11 @@
     "name": "Upgraded Lenovo ThinkPad X1 Carbon 9th Generation i7 1185G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-07-24T15:07:05.257Z"
+  },
+  "69524": {
+    "name": "Dell Latitude 7420 i7 1185G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.945Z"
   },
   "69675": {
     "name": "Lenovo ThinkPad L14 i7 1165G7 - Windows 11",
@@ -2476,6 +2491,11 @@
     "image": null,
     "firstSeen": "2026-11-25T22:47:55.934Z"
   },
+  "82897": {
+    "name": "Upgraded Dell Latitude 5420 i7 1165G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.945Z"
+  },
   "82898": {
     "name": "Lenovo ThinkPad E15 Gen 4 i7 1255U - Windows 11",
     "image": null,
@@ -2681,6 +2701,11 @@
     "image": null,
     "firstSeen": "2026-12-11T21:28:23.569Z"
   },
+  "82978": {
+    "name": "Lenovo ThinkBook 15 G2 i7 1165G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.945Z"
+  },
   "82980": {
     "name": "HP EliteBook 850 G7 | i5-10210U",
     "image": null,
@@ -2860,5 +2885,35 @@
     "name": "Upgraded HP ProBook 430 G6 | Touch | i7-8565U | 500GB SSD",
     "image": null,
     "firstSeen": "2026-12-23T20:54:41.219Z"
+  },
+  "83035": {
+    "name": "Upgraded Lenovo ThinkPad T14 Gen 4 i5 1345U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.945Z"
+  },
+  "83036": {
+    "name": "Microsoft Surface Laptop 4 Ryzen 5 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.945Z"
+  },
+  "83037": {
+    "name": "Upgraded Lenovo ThinkPad P15s i7 1165G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.946Z"
+  },
+  "83038": {
+    "name": "Upgraded Touchscreen Dell Latitude 7420 i7 1185G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.946Z"
+  },
+  "83039": {
+    "name": "Upgraded Dell OptiPlex 5000 i5 12500 Small (SFF) Tower Only - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.714Z"
+  },
+  "83040": {
+    "name": "Lenovo ThinkPad E15 Gen 2 i5 1135G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-24T01:13:11.946Z"
   }
 }
