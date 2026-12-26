@@ -12,7 +12,7 @@
   "minRamGB": 16,
   "minStorageGB": 256,
   "checkIntervalMinutes": 15,
-  "lastCheckedAt": "2026-12-26T00:36:36.435Z",
+  "lastCheckedAt": "2026-12-26T06:42:49.541Z",
   "forceCheck": false,
   "paused": false,
   "sendTestNotification": false
