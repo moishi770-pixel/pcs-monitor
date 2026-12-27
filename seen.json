@@ -876,6 +876,11 @@
     "image": null,
     "firstSeen": "2026-11-06T00:04:33.267Z"
   },
+  "72567": {
+    "name": "Upgraded Dell Latitude 5430 i5 1245U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-27T08:22:49.055Z"
+  },
   "72635": {
     "name": "Upgraded Dell Precision 5560 i7 11850H - Windows 11",
     "image": null,
@@ -2915,5 +2920,10 @@
     "name": "Lenovo ThinkPad E15 Gen 2 i5 1135G7 - Windows 11",
     "image": null,
     "firstSeen": "2026-12-24T01:13:11.946Z"
+  },
+  "83041": {
+    "name": "HP ProBook 455 G10 Notebook Ryzen 3 7330U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-27T08:22:49.055Z"
   }
 }
