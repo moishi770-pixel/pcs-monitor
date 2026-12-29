@@ -871,6 +871,11 @@
     "image": null,
     "firstSeen": "2026-10-08T18:51:14.784Z"
   },
+  "72467": {
+    "name": "Upgraded Dell Latitude 5440 i5 1345U - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-29T21:55:57.277Z"
+  },
   "72516": {
     "name": "Upgraded Touchscreen Dell Precision 5570 i7 12700H - Windows 11",
     "image": null,
@@ -1133,6 +1138,11 @@
     "name": "Dell OptiPlex 3070 i5 9500T Micro Tower Only- Windows 11",
     "image": null,
     "firstSeen": "2026-07-17T22:32:17.217Z"
+  },
+  "77516": {
+    "name": "Dell Latitude 7420 i7 1185G7 - Windows 11",
+    "image": null,
+    "firstSeen": "2026-12-29T21:55:57.277Z"
   },
   "77518": {
     "name": "Microsoft Surface Laptop 4 Ryzen 5 4500U - Windows 11",
